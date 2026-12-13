@@ -9,7 +9,8 @@ const uri = requireEnv("MONGODB_URI");
 const verifyIdToken = createTokenVerifier();
 const pusher = createPusherServer();
 const PORT = Number(process.env.PORT ?? 3003);
-const CLIENT_ORIGIN = process.env.CLIENT_ORIGIN ?? "http://localhost:5175";
+// Nhiều nguồn cách nhau bằng dấu phẩy (dev + preview).
+const CLIENT_ORIGIN = (process.env.CLIENT_ORIGIN ?? "http://localhost:5175").split(",").map((s) => s.trim());
 
 await connectDb(uri);
 const stopStream = startMessageStream({ Message, pusher });

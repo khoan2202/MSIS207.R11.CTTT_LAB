@@ -26,4 +26,4 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 - [x] A Split Context · B Filter/Pagination · C 50 tin trong 2 giây · D `mutateReelTelemetry`
 
 ## Hoàn tất
-- [ ] Kiểm chứng với MongoDB thật, AI_FAILURE_AUDIT.md, HUONG_DAN.md
+- [x] Kiểm chứng với MongoDB thật, AI_FAILURE_AUDIT.md, HUONG_DAN.md

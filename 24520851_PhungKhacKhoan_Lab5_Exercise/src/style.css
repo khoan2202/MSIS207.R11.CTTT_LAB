@@ -39,7 +39,7 @@ input, textarea, select { font: inherit; min-height: 44px; padding: 0.5rem 0.6re
 @container evidence (min-width: 860px) { .grid-layout { grid-template-columns: repeat(3, 1fr); } }
 .evidence-card { display: grid; grid-template-columns: 84px 1fr; gap: 0.75rem; padding: 0.75rem; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; }
 .evidence-card img { width: 100%; height: 112px; object-fit: cover; border-radius: 6px; }
-.evidence-card h3 { margin: 0; font-size: 1rem; }
+.evidence-card h2 { margin: 0; font-size: 1rem; }
 .evidence-card p { margin: 0.25rem 0 0; font-size: 0.9rem; }
 .telemetry-line { font-variant-numeric: tabular-nums; }
 .filters { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; }
@@ -59,3 +59,4 @@ input, textarea, select { font: inherit; min-height: 44px; padding: 0.5rem 0.6re
 .probe-panel dl { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0; }
 .probe-panel dl div { display: flex; gap: 0.5rem; }
 .probe-panel dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+button:has(svg):not(.icon-button) { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; }

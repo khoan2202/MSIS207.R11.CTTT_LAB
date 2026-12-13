@@ -2,15 +2,20 @@
 
 > Kho clip mô phỏng và phòng chat thời gian thực. Mọi số liệu telemetry là dữ liệu giả lập, không phải bằng chứng thật.
 
+## Trang
+- [Evidence](/evidence): lưới clip, lọc và phân trang
+- [Reels](/reels): xem clip dọc
+- [Chat](/chat): phòng chat, nơi đăng ký các WebMCP tool
+
 ## API
-- GET /api/v2/reels?player=Himass|TanVuu : danh sách clip kèm fps, verticalRecoilDeg, syncOffsetMs, endorsements
-- PATCH /api/v2/reels/:id/endorse : tăng số lượt ủng hộ thêm 1
-- GET /api/v2/rooms/:roomId/messages : 50 tin mới nhất. roomId: community-appeal, hen-ho
-- POST /api/v2/rooms/:roomId/messages : gửi tin, body {"text": string <= 500}, cần header Authorization: Bearer <Firebase ID token>
+- [Danh sách clip](/api/v2/reels): GET, lọc bằng ?player=Himass hoặc ?player=TanVuu. Mỗi clip có fps, verticalRecoilDeg, syncOffsetMs, endorsements
+- PATCH /api/v2/reels/:id/endorse: tăng số lượt ủng hộ thêm 1
+- [Tin nhắn mới nhất](/api/v2/rooms/community-appeal/messages): GET, tối đa 50 tin. roomId: community-appeal, hen-ho
+- POST /api/v2/rooms/:roomId/messages: gửi tin, body {"text": string <= 500}, cần header Authorization: Bearer <Firebase ID token>
 
 ## WebMCP tools (trang /chat)
-- searchEvidenceClips({ player }) : chỉ đọc
-- sendSupportMessage({ roomId, message }) : ghi dữ liệu, luôn mở hộp thoại xin phép người dùng
+- searchEvidenceClips({ player }): chỉ đọc
+- sendSupportMessage({ roomId, message }): ghi dữ liệu, luôn mở hộp thoại xin phép người dùng
 
 ## Giới hạn tần suất
 - Đọc tin nhắn: 100 request/phút/IP
