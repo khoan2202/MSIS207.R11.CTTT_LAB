@@ -1,1 +1,48 @@
-:root{}
+:root {
+  color-scheme: dark;
+  --bg: #0b1220; --surface: #161f30; --text: #f8fafc; --muted: #b6c2d4;
+  --accent: #8ab4ff; --on-accent: #0b1220; --danger: #ff9a92; --ok: #6ee7a8; --border: #33415c;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f6f7fb; --surface: #fff; --text: #1b1f2a; --muted: #4b5468;
+  --accent: #1f5fd1; --on-accent: #fff; --danger: #b42318; --ok: #067647; --border: #d0d5dd;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100dvh; background: var(--bg); color: var(--text); }
+a { color: var(--accent); }
+h1 { font-size: clamp(1.35rem, 1rem + 1.6vw, 2rem); line-height: 1.25; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.page { max-width: 1100px; margin: 0 auto; padding: 1.25rem; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.25rem; }
+.muted { color: var(--muted); margin: 0.25rem 0; }
+.error-text { color: var(--danger); font-weight: 500; }
+.notice { border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 8px; padding: 0.5rem 0.75rem; background: var(--surface); }
+/* Mục tiêu chạm tối thiểu 44×44px */
+button { font: inherit; min-height: 44px; min-width: 44px; padding: 0.45rem 0.9rem; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); cursor: pointer; }
+button.secondary { background: var(--surface); color: var(--accent); }
+button:disabled { opacity: 0.55; cursor: not-allowed; }
+input, textarea, select { font: inherit; min-height: 44px; padding: 0.5rem 0.6rem; border: 1px solid var(--muted); border-radius: 6px; background: var(--surface); color: var(--text); }
+.icon-button { display: inline-grid; place-items: center; padding: 0; }
+.icon-moon { display: none; }
+[data-theme="light"] .icon-moon { display: block; }
+[data-theme="light"] .icon-sun { display: none; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skeleton-line { height: 0.9rem; margin: 0.6rem 0; border-radius: 4px; background: var(--border); }
+.skeleton-title { height: 1.4rem; width: 45%; }
+/* Ex 0.2 — Container query: lưới đổi cột theo bề rộng KHUNG CHỨA, không theo màn hình */
+.evidence-container { container-type: inline-size; container-name: evidence; }
+.grid-layout { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+@container evidence (min-width: 520px) { .grid-layout { grid-template-columns: repeat(2, 1fr); } }
+@container evidence (min-width: 860px) { .grid-layout { grid-template-columns: repeat(3, 1fr); } }
+.evidence-card { display: grid; grid-template-columns: 84px 1fr; gap: 0.75rem; padding: 0.75rem; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; }
+.evidence-card img { width: 100%; height: 112px; object-fit: cover; border-radius: 6px; }
+.evidence-card h3 { margin: 0; font-size: 1rem; }
+.evidence-card p { margin: 0.25rem 0 0; font-size: 0.9rem; }
+.telemetry-line { font-variant-numeric: tabular-nums; }
+.filters { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; }
+.chips, .pagination { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.pagination { margin-top: 1rem; }
+.search-field { display: grid; gap: 0.25rem; font-weight: 600; flex: 1 1 220px; }
