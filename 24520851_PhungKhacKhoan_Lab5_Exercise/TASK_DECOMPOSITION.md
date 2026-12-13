@@ -20,7 +20,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 - [x] Ex 2.2: Change Stream + verifyFirebaseToken
 - [x] Ex 3.1: tool chỉ đọc `searchEvidenceClips`
 - [x] Ex 3.2: tool ghi `sendSupportMessage` có consent + llms.txt + CSS Modules/lucide
-- [ ] Ghép workspace chat
+- [x] Ghép workspace chat
 
 ## Live Defense
 - [ ] A Split Context · B Filter/Pagination · C 50 tin trong 2 giây · D `mutateReelTelemetry`

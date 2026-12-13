@@ -3,6 +3,7 @@ import { Link } from "react-router";
 const ITEMS = [
   { to: "/evidence", title: "Sprint 1 · Evidence Dashboard", text: "Pure useReducer, Split Context, phân trang derived, container query." },
   { to: "/reels", title: "Sprint 2 · Handcam POV Reels", text: "Scroll-snap 100dvh, IntersectionObserver, đếm ủng hộ bằng $inc." },
+  { to: "/chat", title: "Sprint 3 · Real-Time Agentic Chat", text: "Change Streams, đúng 1 WebSocket, Firebase Auth, WebMCP có xin phép." },
 ];
 
 export default function Home() {

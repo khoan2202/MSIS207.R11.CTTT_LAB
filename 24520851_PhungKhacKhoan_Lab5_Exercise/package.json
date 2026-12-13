@@ -9,6 +9,7 @@
     "seed": "node --env-file-if-exists=.env server/seed.js",
     "db:init": "node scripts/init-replica.mjs",
     "stress": "node --env-file-if-exists=.env scripts/stress-endorse.mjs",
+    "burst": "node --env-file-if-exists=.env scripts/burst-messages.mjs",
     "pusher:local": "node scripts/pusher-local.mjs",
     "auth:local": "npx -y firebase-tools emulators:start --only auth --project demo-lab5",
     "build": "vite build",
