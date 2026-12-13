@@ -9,6 +9,7 @@ export function fakeModels() {
   const reels = new Map(REELS.map((r) => [r._id, { ...r }]));
   let signatures = [];
   const drafts = [];
+  const messages = [];
   return {
     drafts,
     reels,
@@ -36,6 +37,15 @@ export function fakeModels() {
       create: async (data) => {
         const doc = { _id: String(drafts.length + 1), createdAt: new Date(1e12), ...data };
         drafts.push(doc);
+        return doc;
+      },
+    },
+    messages,
+    Message: {
+      find: ({ roomId }) => query(messages.filter((m) => m.roomId === roomId).reverse()),
+      create: async (data) => {
+        const doc = { _id: String(messages.length + 1), createdAt: new Date(1e12 + messages.length), ...data };
+        messages.push(doc);
         return doc;
       },
     },

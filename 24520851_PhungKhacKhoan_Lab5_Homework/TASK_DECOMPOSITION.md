@@ -16,7 +16,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 - [x] Trang Copilot hai giao diện, llms.txt, robots.txt
 
 ## HW3 — Multi-Room Real-Time Chat & Deploy
-- [ ] Backend chat: token guard 401, Change Stream theo phòng
+- [x] Backend chat: token guard 401, Change Stream theo phòng
 - [ ] Giao diện 2 phòng, drawer `@container`, 1 WebSocket
 - [ ] Cấu hình deploy một dịch vụ
 

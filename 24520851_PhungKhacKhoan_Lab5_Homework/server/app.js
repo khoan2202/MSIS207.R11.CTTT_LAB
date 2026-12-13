@@ -3,6 +3,7 @@ import cors from "cors";
 import { createVoterHasher } from "./endorse.js";
 import { createVerifyFirebaseToken } from "./middleware/verifyFirebaseToken.js";
 import { copilotRoutes } from "./routes/copilot.js";
+import { messageRoutes } from "./routes/messages.js";
 import { reelRoutes } from "./routes/reels.js";
 
 export function createApp({ models, verifyIdToken, voterSecret, clientOrigin = "http://localhost:5176", trustProxy = 0, logger = console }) {
@@ -17,6 +18,7 @@ export function createApp({ models, verifyIdToken, voterSecret, clientOrigin = "
   app.get("/api/health", (_req, res) => res.json({ ok: true }));
   app.use("/api", reelRoutes(models, { verifyToken, voterHashOf: createVoterHasher(voterSecret) }));
   app.use("/api", copilotRoutes(models, { verifyToken }));
+  app.use("/api", messageRoutes(models, { verifyToken }));
   app.use("/api", (_req, res) => res.status(404).json({ error: "Endpoint không tồn tại." }));
 
   app.use((err, _req, res, _next) => {
