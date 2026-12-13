@@ -12,7 +12,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 
 ## Sprint 2 — Reels 60fps + bộ đếm atomic
 - [x] Ex 1.1: `ReelCard` + IntersectionObserver + marquee CSS
-- [ ] Ex 1.2: Express 5 + Mongoose 8 `$inc`
+- [x] Ex 1.2: Express 5 + Mongoose 8 `$inc`
 - [ ] Nối giao diện với API, stress test bấm đồng thời
 
 ## Sprint 3 — Real-time Agentic Chat

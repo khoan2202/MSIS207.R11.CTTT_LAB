@@ -17,7 +17,10 @@ export default function ReelCard({ reel, children }) {
       if (entry.isIntersecting) {
         // play() trả Promise và reject khi trình duyệt chặn autoplay có tiếng, hoặc khi pause() chen ngang.
         video.play().catch((err) => {
-          if (err.name === "NotAllowedError") setMuted(true);
+          if (err.name !== "NotAllowedError") return;
+          video.muted = true; // phát lại ngay ở chế độ tắt tiếng
+          setMuted(true);
+          video.play().catch(() => {});
         });
       } else {
         video.pause();
