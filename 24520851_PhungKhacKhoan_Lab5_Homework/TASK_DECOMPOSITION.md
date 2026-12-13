@@ -7,7 +7,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 
 ## HW1 — Telemetry Reels Platform
 - [x] Backend: EvidenceReel + AppealSignature, endorse idempotent trong transaction, HTTP 409
-- [ ] RecoilTelemetryHud: NOMINAL / MARGINAL / DESYNC, chênh lệch theo khu vực
+- [x] RecoilTelemetryHud: NOMINAL / MARGINAL / DESYNC, chênh lệch theo khu vực
 - [ ] Feed dọc + lọc derived theo người chơi và vòng đấu, AbortController
 
 ## HW2 — Agentic WebMCP Copilot
