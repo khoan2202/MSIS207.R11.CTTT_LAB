@@ -21,4 +21,4 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 - [x] Cấu hình deploy một dịch vụ
 
 ## Hoàn tất
-- [x] Kiểm chứng thật, AI_FAILURE_AUDIT.md, HUONG_DAN.md
+- [x] Kiểm chứng thật, AI_FAILURE_AUDIT.md

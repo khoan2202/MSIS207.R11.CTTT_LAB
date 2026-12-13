@@ -44,6 +44,6 @@ Khi đổi phòng, console có cảnh báo "WebSocket is already in CLOSING or C
 Performance dao động giữa các lần chạy (lần trước 96 / 82 / 85) vì đo trên máy cá nhân.
 
 ## Chưa kiểm chứng
-- Chưa deploy lên Render và chưa chạy với tài khoản Atlas, Pusher, Firebase thật. Các bước ở `HUONG_DAN.md`.
+- Chưa deploy lên Render và chưa chạy với tài khoản Atlas, Pusher, Firebase thật.
 - Chưa thử với trình đọc màn hình thật (NVDA).
 - `npm audit` báo lỗ hổng trong driver MongoDB của Mongoose 8; bản vá nằm ở Mongoose 9. Giữ Mongoose 8 theo đề.
