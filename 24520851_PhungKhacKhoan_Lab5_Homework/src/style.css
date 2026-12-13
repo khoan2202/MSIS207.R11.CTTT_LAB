@@ -48,3 +48,4 @@ button:has(svg):not(.icon-button) { display: inline-flex; align-items: center; j
 .timeline time { display: block; color: var(--muted); font-variant-numeric: tabular-nums; }
 .timeline p { margin: 0.25rem 0 0; }
 section > .card { margin-top: 1rem; }
+@media (max-width: 600px) { .app-header { flex-direction: column; align-items: stretch; } }
