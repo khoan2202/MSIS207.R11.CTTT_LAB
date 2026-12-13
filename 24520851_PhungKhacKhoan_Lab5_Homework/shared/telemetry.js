@@ -31,3 +31,34 @@ export function fpsStability(samples) {
   const avg = deltas.reduce((a, b) => a + b, 0) / deltas.length;
   return Math.round((avg / Math.max(...deltas)) * 1000) / 10;
 }
+
+export function summarizeTelemetry(reel) {
+  const samples = buildSamples(reel);
+  return {
+    reelId: String(reel._id),
+    title: reel.title,
+    simulated: true,
+    fps: reel.fps,
+    status: badgeOf(reel.fps),
+    fpsStabilityPct: fpsStability(samples),
+    verticalRecoilDeg: reel.verticalRecoilDeg,
+    syncOffsetMs: reel.syncOffsetMs,
+    samples,
+  };
+}
+
+// So thời điểm quay clip với các mốc đã công bố. Chỉ so thời gian, không kết luận đúng sai.
+export function compareTimeline(reel, timeline) {
+  const recorded = new Date(reel.recordedAt).getTime();
+  return {
+    reelId: String(reel._id),
+    title: reel.title,
+    recordedAt: new Date(recorded).toISOString(),
+    simulated: true,
+    note: "Thời điểm quay và telemetry là dữ liệu mô phỏng; kết quả không chứng minh hay bác bỏ án phạt.",
+    events: timeline.map((e) => {
+      const hours = Math.round(((new Date(e.at).getTime() - recorded) / 3_600_000) * 10) / 10;
+      return { id: e.id, title: e.title, at: e.at, source: e.source.url, hoursFromClip: hours, clipIsBefore: hours > 0 };
+    }),
+  };
+}

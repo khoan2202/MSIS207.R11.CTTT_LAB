@@ -1,4 +1,5 @@
 import mongoose from "mongoose";
+import { AppealDraft } from "./AppealDraft.js";
 import { AppealSignature } from "./AppealSignature.js";
 import { EvidenceReel } from "./EvidenceReel.js";
 
@@ -12,6 +13,6 @@ export async function runInTransaction(work) {
 }
 
 // Chờ tạo xong collection + index trước khi nhận request: thiếu unique index thì ký trùng sẽ lọt.
-export const initModels = () => Promise.all([EvidenceReel.init(), AppealSignature.init()]);
+export const initModels = () => Promise.all([EvidenceReel.init(), AppealSignature.init(), AppealDraft.init()]);
 
-export const models = { EvidenceReel, AppealSignature, runInTransaction };
+export const models = { EvidenceReel, AppealSignature, AppealDraft, runInTransaction };

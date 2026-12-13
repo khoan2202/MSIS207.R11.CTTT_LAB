@@ -11,7 +11,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 - [x] Feed dọc + lọc derived theo người chơi và vòng đấu, AbortController
 
 ## HW2 — Agentic WebMCP Copilot
-- [ ] API telemetry, case timeline, appeal draft + schema Zod + lọc văn bản không tin cậy
+- [x] API telemetry, case timeline, appeal draft + schema Zod + lọc văn bản không tin cậy
 - [ ] 3 tool WebMCP + cổng xin phép
 - [ ] Trang Copilot hai giao diện, llms.txt, robots.txt
 

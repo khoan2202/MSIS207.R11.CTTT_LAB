@@ -8,11 +8,14 @@ const isId = (id) => /^[0-9a-f]{24}$/.test(String(id));
 export function fakeModels() {
   const reels = new Map(REELS.map((r) => [r._id, { ...r }]));
   let signatures = [];
+  const drafts = [];
   return {
+    drafts,
     reels,
     signatureCount: () => signatures.length,
     EvidenceReel: {
       find: () => query([...reels.values()]),
+      findById: (id) => query(reels.get(String(id)) ?? null),
       findByIdAndUpdate: vi.fn(async (id, update) => {
         const doc = reels.get(String(id));
         if (!doc) return null;
@@ -26,6 +29,14 @@ export function fakeModels() {
         if (!isId(doc.reelId)) throw Object.assign(new Error("cast"), { name: "ValidationError" });
         if (signatures.some((s) => s.reelId === doc.reelId && s.voterHash === doc.voterHash)) throw Object.assign(new Error("E11000"), { code: 11000 });
         signatures.push(doc);
+      },
+    },
+    AppealDraft: {
+      find: ({ authorUid }) => query(drafts.filter((d) => d.authorUid === authorUid)),
+      create: async (data) => {
+        const doc = { _id: String(drafts.length + 1), createdAt: new Date(1e12), ...data };
+        drafts.push(doc);
+        return doc;
       },
     },
     runInTransaction: async (work) => {
