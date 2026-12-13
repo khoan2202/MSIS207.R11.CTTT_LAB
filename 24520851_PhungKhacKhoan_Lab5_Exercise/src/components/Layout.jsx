@@ -5,6 +5,7 @@ import { RenderProbe } from "./RenderProbe.jsx";
 const NAV = [
   { to: "/", label: "Trang chủ", end: true },
   { to: "/evidence", label: "Sprint 1 · Evidence" },
+  { to: "/reels", label: "Sprint 2 · Reels" },
 ];
 
 // Layout KHÔNG đọc AppState => không render lại khi phân trang hay khi có dữ liệu live.

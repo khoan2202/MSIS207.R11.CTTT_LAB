@@ -11,7 +11,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 - [x] Ghép vào Layout, đo Profiler: ThemeToggle không render khi đổi trang
 
 ## Sprint 2 — Reels 60fps + bộ đếm atomic
-- [ ] Ex 1.1: `ReelCard` + IntersectionObserver + marquee CSS
+- [x] Ex 1.1: `ReelCard` + IntersectionObserver + marquee CSS
 - [ ] Ex 1.2: Express 5 + Mongoose 8 `$inc`
 - [ ] Nối giao diện với API, stress test bấm đồng thời
 
