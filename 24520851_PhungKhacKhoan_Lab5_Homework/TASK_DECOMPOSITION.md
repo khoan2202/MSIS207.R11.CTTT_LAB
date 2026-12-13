@@ -12,7 +12,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 
 ## HW2 — Agentic WebMCP Copilot
 - [x] API telemetry, case timeline, appeal draft + schema Zod + lọc văn bản không tin cậy
-- [ ] 3 tool WebMCP + cổng xin phép
+- [x] 3 tool WebMCP + cổng xin phép
 - [ ] Trang Copilot hai giao diện, llms.txt, robots.txt
 
 ## HW3 — Multi-Room Real-Time Chat & Deploy
