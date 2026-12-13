@@ -1,0 +1,44 @@
+# Render Blueprint: một web service phục vụ cả API và giao diện.
+# Biến "sync: false" phải tự điền trên trang Render, KHÔNG ghi giá trị vào file này.
+services:
+  - type: web
+    name: uit-s3t-lab5-homework
+    runtime: node
+    rootDir: 24520851_PhungKhacKhoan_Lab5_Homework
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: VOTER_HASH_SECRET
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      - key: PUSHER_APP_ID
+        sync: false
+      - key: PUSHER_KEY
+        sync: false
+      - key: PUSHER_SECRET
+        sync: false
+      - key: PUSHER_CLUSTER
+        sync: false
+      - key: FIREBASE_PROJECT_ID
+        sync: false
+      # Biến VITE_* được nhúng lúc build, không phải bí mật.
+      - key: VITE_API_URL
+        value: ""
+      - key: VITE_PUSHER_KEY
+        sync: false
+      - key: VITE_PUSHER_CLUSTER
+        sync: false
+      - key: VITE_FIREBASE_API_KEY
+        sync: false
+      - key: VITE_FIREBASE_AUTH_DOMAIN
+        sync: false
+      - key: VITE_FIREBASE_PROJECT_ID
+        sync: false
+      - key: VITE_FIREBASE_APP_ID
+        sync: false
