@@ -7,6 +7,7 @@ const NAV = [
   { to: "/evidence", label: "Sprint 1 · Evidence" },
   { to: "/reels", label: "Sprint 2 · Reels" },
   { to: "/chat", label: "Sprint 3 · Chat" },
+  { to: "/defense", label: "Live Defense" },
 ];
 
 // Layout KHÔNG đọc AppState => không render lại khi phân trang hay khi có dữ liệu live.

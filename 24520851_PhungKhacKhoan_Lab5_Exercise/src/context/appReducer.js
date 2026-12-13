@@ -39,6 +39,10 @@ export function appReducer(state, action) {
       return state.search === action.payload ? state : { ...state, search: action.payload, currentPage: 1 };
     case "SET_PAGE":
       return state.currentPage === action.payload ? state : { ...state, currentPage: action.payload };
+    case "NEXT_PAGE":
+      return { ...state, currentPage: state.currentPage + 1 };
+    case "SET_FPS":
+      return { ...state, evidenceList: state.evidenceList.map((e) => (e._id === action.payload.id ? { ...e, fps: action.payload.fps } : e)) };
     case "SET_ROOM":
       return state.activeRoom === action.payload ? state : { ...state, activeRoom: action.payload, messages: [], chatError: null };
     case "MERGE_MESSAGES":

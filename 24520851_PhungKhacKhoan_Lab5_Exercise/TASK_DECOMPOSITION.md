@@ -23,7 +23,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 - [x] Ghép workspace chat
 
 ## Live Defense
-- [ ] A Split Context · B Filter/Pagination · C 50 tin trong 2 giây · D `mutateReelTelemetry`
+- [x] A Split Context · B Filter/Pagination · C 50 tin trong 2 giây · D `mutateReelTelemetry`
 
 ## Hoàn tất
 - [ ] Kiểm chứng với MongoDB thật, AI_FAILURE_AUDIT.md, HUONG_DAN.md

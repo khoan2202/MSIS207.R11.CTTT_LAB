@@ -6,6 +6,7 @@ import styles from "./AgentPanel.module.css";
 const SAMPLES = {
   searchEvidenceClips: { player: "Himass" },
   sendSupportMessage: { roomId: "community-appeal", message: "Đề nghị ban tổ chức công bố log máy chủ." },
+  mutateReelTelemetry: { reelId: "0000000000000000005a0000", fps: 30 },
 };
 
 // Đóng vai agent: liệt kê tool đang đăng ký và gọi chúng bằng JSON.
