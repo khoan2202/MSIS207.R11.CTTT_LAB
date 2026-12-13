@@ -43,3 +43,8 @@ input, textarea, select { font: inherit; min-height: 44px; padding: 0.5rem 0.6re
 .hw-list h2 { font-size: 1.1rem; margin-top: 0; }
 button:has(svg):not(.icon-button) { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; }
 .header-tools, .auth-box { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.5rem 0.75rem; }
+.center { text-align: center; }
+.timeline { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.75rem; }
+.timeline time { display: block; color: var(--muted); font-variant-numeric: tabular-nums; }
+.timeline p { margin: 0.25rem 0 0; }
+section > .card { margin-top: 1rem; }

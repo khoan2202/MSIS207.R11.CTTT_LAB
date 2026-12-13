@@ -4,6 +4,8 @@ import Layout from "./components/Layout.jsx";
 import Skeleton from "./components/Skeleton.jsx";
 import Home from "./pages/Home.jsx";
 
+const ReelsPage = lazy(() => import("./pages/ReelsPage.jsx"));
+
 const page = (Component) => <Suspense fallback={<Skeleton lines={6} minHeight={600} />}><Component /></Suspense>;
 
 export default function App() {
@@ -11,6 +13,7 @@ export default function App() {
     <Routes>
       <Route path="/" element={<Layout />}>
         <Route index element={<Home />} />
+        <Route path="reels" element={page(ReelsPage)} />
         <Route path="*" element={<h1>404 — Không tìm thấy trang</h1>} />
       </Route>
     </Routes>

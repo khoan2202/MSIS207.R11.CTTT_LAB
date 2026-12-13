@@ -2,7 +2,10 @@ import { NavLink, Outlet } from "react-router";
 import AuthButton from "./AuthButton.jsx";
 import ThemeToggle from "./ThemeToggle.jsx";
 
-const NAV = [{ to: "/", label: "Trang chủ", end: true }];
+const NAV = [
+  { to: "/", label: "Trang chủ", end: true },
+  { to: "/reels", label: "HW1 · Telemetry Reels" },
+];
 
 export default function Layout() {
   return (

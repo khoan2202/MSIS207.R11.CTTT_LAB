@@ -1,6 +1,8 @@
 import { Link } from "react-router";
 
-const ITEMS = [];
+const ITEMS = [
+  { to: "/reels", title: "HW1 · Telemetry Reels Platform", text: "Feed dọc 60fps, HUD telemetry, mỗi người ký ủng hộ một lần (HTTP 409)." },
+];
 
 export default function Home() {
   return (
