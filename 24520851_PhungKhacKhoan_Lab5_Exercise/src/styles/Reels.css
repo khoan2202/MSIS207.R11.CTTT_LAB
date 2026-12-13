@@ -16,3 +16,4 @@
   .ticker-track { animation: none; transform: none; }
   .ticker-track [aria-hidden] { display: none; }
 }
+.endorse-count { font-weight: 700; font-variant-numeric: tabular-nums; background: rgb(11 18 32 / 0.82); border-radius: 999px; padding: 0 0.6rem; }
