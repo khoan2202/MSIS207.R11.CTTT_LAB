@@ -17,7 +17,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 
 ## HW3 — Multi-Room Real-Time Chat & Deploy
 - [x] Backend chat: token guard 401, Change Stream theo phòng
-- [ ] Giao diện 2 phòng, drawer `@container`, 1 WebSocket
+- [x] Giao diện 2 phòng, drawer `@container`, 1 WebSocket
 - [ ] Cấu hình deploy một dịch vụ
 
 ## Hoàn tất

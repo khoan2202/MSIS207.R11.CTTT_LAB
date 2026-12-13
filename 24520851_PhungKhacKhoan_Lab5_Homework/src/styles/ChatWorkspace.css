@@ -1,0 +1,31 @@
+/* Container query: layout đổi theo bề rộng khung chat, không theo màn hình */
+.chat-workspace-container { container-type: inline-size; container-name: chatWorkspace; }
+.chat-workspace { display: grid; grid-template-columns: 260px 1fr; min-height: 560px; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; background: var(--surface); }
+.chat-drawer { border-right: 1px solid var(--border); padding: 1rem; }
+.chat-drawer h2 { margin: 0 0 0.75rem; font-size: 1rem; }
+.chat-drawer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.chat-drawer li button { width: 100%; text-align: left; }
+.drawer-toggle { display: none; min-height: 44px; min-width: 44px; }
+.chat-main { display: grid; grid-template-rows: auto 1fr auto; min-width: 0; padding: 1rem; gap: 0.75rem; }
+.chat-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
+.chat-head h2 { margin: 0; font-size: 1.15rem; }
+.chat-head p { margin: 0; }
+.socket-stats { margin-left: auto; font-variant-numeric: tabular-nums; }
+.chat-log { height: 340px; overflow-y: auto; padding: 0.75rem; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); display: grid; gap: 0.6rem; align-content: start; }
+/* Nền và chữ bong bóng cố định ở cả hai giao diện: tương phản ~15:1 */
+.chat-bubble { background: #161f30; color: #f8fafc; border: 1px solid #33415c; border-radius: 12px; padding: 0.5rem 0.8rem; max-width: 85%; overflow-wrap: anywhere; }
+.chat-bubble.mine { justify-self: end; background: #1d3b72; }
+.chat-bubble p { margin: 0.15rem 0 0; white-space: pre-wrap; }
+.chat-bubble time { color: #cbd5e1; font-size: 0.85rem; margin-left: 0.5rem; }
+.chat-form { display: grid; grid-template-columns: 1fr auto; gap: 0.5rem; align-items: end; }
+.chat-form label { grid-column: 1 / -1; font-weight: 600; }
+.chat-form textarea { width: 100%; resize: vertical; }
+.chat-send-btn { min-height: 44px; min-width: 44px; }
+.chat-foot p { margin: 0; min-height: 1.5em; }
+@container chatWorkspace (max-width: 600px) {
+  .chat-workspace { grid-template-columns: 1fr; }
+  .drawer-toggle { display: inline-flex; }
+  .chat-drawer { display: none; border-right: 0; border-bottom: 1px solid var(--border); }
+  .chat-drawer[data-open="true"] { display: block; }
+  .socket-stats { margin-left: 0; }
+}

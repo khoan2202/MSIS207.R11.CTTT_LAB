@@ -6,6 +6,7 @@ const NAV = [
   { to: "/", label: "Trang chủ", end: true },
   { to: "/reels", label: "HW1 · Telemetry Reels" },
   { to: "/copilot", label: "HW2 · Agentic Copilot" },
+  { to: "/chat", label: "HW3 · Multi-Room Chat" },
 ];
 
 export default function Layout() {
