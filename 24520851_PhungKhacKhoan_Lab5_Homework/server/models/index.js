@@ -1,0 +1,17 @@
+import mongoose from "mongoose";
+import { AppealSignature } from "./AppealSignature.js";
+import { EvidenceReel } from "./EvidenceReel.js";
+
+export async function runInTransaction(work) {
+  const session = await mongoose.startSession();
+  try {
+    return await session.withTransaction(() => work(session)); // tự thử lại khi hai transaction đụng nhau
+  } finally {
+    await session.endSession();
+  }
+}
+
+// Chờ tạo xong collection + index trước khi nhận request: thiếu unique index thì ký trùng sẽ lọt.
+export const initModels = () => Promise.all([EvidenceReel.init(), AppealSignature.init()]);
+
+export const models = { EvidenceReel, AppealSignature, runInTransaction };

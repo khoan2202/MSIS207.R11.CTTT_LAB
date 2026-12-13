@@ -6,7 +6,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 - [x] Khởi tạo dự án, quy tắc, AppProvider, AuthProvider, Layout
 
 ## HW1 — Telemetry Reels Platform
-- [ ] Backend: EvidenceReel + AppealSignature, endorse idempotent trong transaction, HTTP 409
+- [x] Backend: EvidenceReel + AppealSignature, endorse idempotent trong transaction, HTTP 409
 - [ ] RecoilTelemetryHud: NOMINAL / MARGINAL / DESYNC, chênh lệch theo khu vực
 - [ ] Feed dọc + lọc derived theo người chơi và vòng đấu, AbortController
 
