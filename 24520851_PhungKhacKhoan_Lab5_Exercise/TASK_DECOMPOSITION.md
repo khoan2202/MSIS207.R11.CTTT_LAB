@@ -19,7 +19,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 - [x] Ex 2.1: `useRealtimeRoom` không rò socket + Firebase Modular
 - [x] Ex 2.2: Change Stream + verifyFirebaseToken
 - [x] Ex 3.1: tool chỉ đọc `searchEvidenceClips`
-- [ ] Ex 3.2: tool ghi `sendSupportMessage` có consent + llms.txt + CSS Modules/lucide
+- [x] Ex 3.2: tool ghi `sendSupportMessage` có consent + llms.txt + CSS Modules/lucide
 - [ ] Ghép workspace chat
 
 ## Live Defense
