@@ -18,7 +18,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 ## Sprint 3 — Real-time Agentic Chat
 - [x] Ex 2.1: `useRealtimeRoom` không rò socket + Firebase Modular
 - [x] Ex 2.2: Change Stream + verifyFirebaseToken
-- [ ] Ex 3.1: tool chỉ đọc `searchEvidenceClips`
+- [x] Ex 3.1: tool chỉ đọc `searchEvidenceClips`
 - [ ] Ex 3.2: tool ghi `sendSupportMessage` có consent + llms.txt + CSS Modules/lucide
 - [ ] Ghép workspace chat
 
