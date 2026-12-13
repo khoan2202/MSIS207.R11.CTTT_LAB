@@ -57,6 +57,9 @@ API chỉ cho phép cổng 5175 nên bản build ở cổng 4175 không gọi đ
 ### 13. Nhảy cấp heading (Lighthouse `heading-order`)
 Thẻ clip dùng `<h3>` ngay sau `<h1>`. **Sửa:** `<h2>`, Accessibility 98 → 100.
 
+### 14. `llms.txt` hiện sai dấu tiếng Việt
+Vite trả file `.txt` không có `charset`. **Sửa:** middleware nhỏ trong `vite.config.js` đặt `charset=utf-8`. Khi đưa lên host tĩnh cần kiểm tra lại header này.
+
 ## C. Năm lỗi đề yêu cầu theo dõi (slide 29)
 | Lỗi | Trạng thái trong repo |
 |---|---|
