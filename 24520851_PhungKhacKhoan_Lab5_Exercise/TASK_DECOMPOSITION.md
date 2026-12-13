@@ -6,7 +6,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 - [x] Khởi tạo Vite React 19, Express 5, Mongoose 8, quy tắc dự án, clip mô phỏng
 
 ## Sprint 1 — Evidence Dashboard Shell
-- [ ] Ex 0.1: `appReducer` thuần + Split Context
+- [x] Ex 0.1: `appReducer` thuần + Split Context
 - [ ] Ex 0.2: `EvidenceGrid` phân trang derived + container query
 - [ ] Ghép vào Layout, đo Profiler: ThemeToggle không render khi đổi trang
 
