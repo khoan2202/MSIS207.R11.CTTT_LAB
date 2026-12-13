@@ -46,3 +46,16 @@ input, textarea, select { font: inherit; min-height: 44px; padding: 0.5rem 0.6re
 .chips, .pagination { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .pagination { margin-top: 1rem; }
 .search-field { display: grid; gap: 0.25rem; font-weight: 600; flex: 1 1 220px; }
+.app-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; background: var(--surface); border-bottom: 1px solid var(--border); padding: 0.75rem 1.25rem; }
+.app-title { margin: 0 0 0.35rem; font-weight: 700; font-size: 1.1rem; }
+.main-nav { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.main-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.25rem 0.75rem; border-radius: 6px; text-decoration: none; color: var(--muted); }
+.main-nav a.active { background: var(--accent); color: var(--on-accent); }
+.skip-link { position: absolute; left: 0.5rem; top: -4rem; background: var(--accent); color: var(--on-accent); padding: 0.75rem; border-radius: 6px; z-index: 10; }
+.skip-link:focus { top: 0.5rem; }
+.hw-list { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.hw-list h2 { font-size: 1.1rem; margin-top: 0; }
+.probe-panel { margin-top: 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+.probe-panel dl { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0; }
+.probe-panel dl div { display: flex; gap: 0.5rem; }
+.probe-panel dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }

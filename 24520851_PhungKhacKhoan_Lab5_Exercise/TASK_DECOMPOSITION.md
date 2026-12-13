@@ -8,7 +8,7 @@ Mỗi task: contract → test → code → kiểm tra → commit.
 ## Sprint 1 — Evidence Dashboard Shell
 - [x] Ex 0.1: `appReducer` thuần + Split Context
 - [x] Ex 0.2: `EvidenceGrid` phân trang derived + container query
-- [ ] Ghép vào Layout, đo Profiler: ThemeToggle không render khi đổi trang
+- [x] Ghép vào Layout, đo Profiler: ThemeToggle không render khi đổi trang
 
 ## Sprint 2 — Reels 60fps + bộ đếm atomic
 - [ ] Ex 1.1: `ReelCard` + IntersectionObserver + marquee CSS
