@@ -1,0 +1,12 @@
+# Cho phép thu thập trang công khai và llms.txt; chặn toàn bộ API.
+User-agent: *
+Allow: /
+Allow: /llms.txt
+Disallow: /api/
+
+# Bot thu thập dữ liệu huấn luyện AI: không cho phép dùng nội dung cộng đồng.
+User-agent: GPTBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: ClaudeBot
+Disallow: /

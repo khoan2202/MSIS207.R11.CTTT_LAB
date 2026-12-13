@@ -5,6 +5,7 @@ import ThemeToggle from "./ThemeToggle.jsx";
 const NAV = [
   { to: "/", label: "Trang chủ", end: true },
   { to: "/reels", label: "HW1 · Telemetry Reels" },
+  { to: "/copilot", label: "HW2 · Agentic Copilot" },
 ];
 
 export default function Layout() {
